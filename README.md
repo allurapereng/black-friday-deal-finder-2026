@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/black-friday-deal-finder-01/allurapereng/black-friday-deal-finder-2026/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 [![reward](https://make.fun/badge/black-friday-deal-finder-01/allurapereng/black-friday-deal-finder-2026/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-PriceProof — a Black Friday deal finder that proves every price. 44 real Black Friday and Cyber Monday deals, each found and checked on 27 November 2026, with an honest verdict on every one (NEW LOW, STRONG, ROUTINE, or INFLATED), a 0–100 deal score, search and filters by category, store and discount, sorting, and the same product compared across stores for 10 products. A static site: no build step, no network request, works on desktop and on a phone.
+PriceProof — a Black Friday deal finder that proves every price. 54 real Black Friday and Cyber Monday deals, each found and checked on 27 November 2026, with an honest verdict on every one (NEW LOW, STRONG, ROUTINE, or INFLATED), a 0–100 deal score, search and filters by category, store and discount, sorting, and the same product compared across stores for 10 products. A static site: no build step, no network request, works on desktop and on a phone.
 
 ## Run it
 
