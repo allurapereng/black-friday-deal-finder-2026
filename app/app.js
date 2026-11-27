@@ -86,7 +86,7 @@ function render() {
     document.title = `${found ? found.title : 'Deal not found'} | PriceProof`;
     app.innerHTML = found ? dealDetail(found, deals) : notFound();
   } else {
-    document.title = 'PriceProof — 44 Black Friday deals checked 27 Nov 2026';
+    document.title = 'PriceProof — 54 Black Friday deals checked 27 Nov 2026';
     app.innerHTML = board(state);
     const form = document.getElementById('filters');
     form.addEventListener('input', () => {

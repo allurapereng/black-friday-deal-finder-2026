@@ -1,4 +1,4 @@
-// PriceProof deal data — 44 Black Friday / Cyber Monday deals, each read and
+// PriceProof deal data — 54 Black Friday / Cyber Monday deals, each read and
 // checked by the builder on Friday 27 November 2026 from the named source.
 //
 // One deal, one object. The only numbers typed by hand are the two prices the
@@ -21,7 +21,9 @@
 // Each deal also carries the link to the product at its store (a store search
 // page where the product is listed, or the service's own page for a
 // subscription), the UTC time the price was read, and the named source that
-// showed the price. `compare` lists other stores' prices for the same
+// showed the price. Six of the ten v2 deals link straight to the product page
+// (amazon.com/dp/<ASIN>) where the ASIN is published in a source; the rest
+// keep the store-search pattern. `compare` lists other stores' prices for the same
 // product, only where a second source names them — the 10 cross-store
 // products. `Oura` appears there as a brand store, not in STORES, because it
 // is only ever a comparison price, never the deal's own store.
@@ -46,6 +48,7 @@ export const STORES = [
   'Costco',
   'Newegg',
   'Apple',
+  'Samsung',
   'Hulu',
   'HBO Max',
   'Peacock',
@@ -693,6 +696,141 @@ export const deals = [
       { store: 'Walmart', price: 18 },
       { store: 'Best Buy', price: 18 },
     ],
+  },
+  // v2 — 10 deals added 27 Nov 2026 (16:21-16:25 UTC), each read from the
+  // named source. Gaming 2 -> 10, TVs 3 -> 5. Direct product URLs where
+  // the ASIN is published in a source (6 of 10); the rest keep the v1
+  // store-search pattern. Amazon returns 503 to curl on every page, so a
+  // direct dp URL is browser-verified, not curl-verified (see TEST_LOG §5).
+  {
+    id: 'donkey-kong-bananza',
+    title: 'Donkey Kong Bananza (Nintendo Switch 2)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 49.99,
+    was: 69.99,
+    url: 'https://www.amazon.com/Donkey-Kong-Bananza-Nintendo-Switch-2/dp/B0F66KLYVH',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; dealnews; CNN Underscored',
+    checked: '2026-11-27T16:21:00Z',
+    verdict: 'NEW LOW',
+    evidence: 'All-time low $49.99 at Amazon (was $69.99), per smartdealus',
+  },
+  {
+    id: 'kirby-air-riders',
+    title: 'Kirby Air Riders (Nintendo Switch 2)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 49.99,
+    was: 69.99,
+    url: 'https://www.amazon.com/dp/B0FN13VMCC',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; Slickdeals; Polygon',
+    checked: '2026-11-27T16:25:00Z',
+    verdict: 'STRONG',
+    evidence: '29% off first-party Switch 2 racer, $49.99 at Amazon (was $69.99)',
+  },
+  {
+    id: 'metroid-prime-4-beyond-switch-2',
+    title: 'Metroid Prime 4: Beyond — Nintendo Switch 2 Edition',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 49,
+    was: 69.99,
+    url: 'https://www.amazon.com/s?k=Metroid+Prime+4+Beyond+Nintendo+Switch+2+Edition',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; CNN Underscored; Nintendo Life',
+    checked: '2026-11-27T16:21:00Z',
+    verdict: 'STRONG',
+    evidence: '30% off Samus\u2019 Switch 2 debut, $49 at Amazon (was $69.99)',
+  },
+  {
+    id: 'super-mario-party-jamboree-switch-2',
+    title: 'Super Mario Party Jamboree — Nintendo Switch 2 Edition + Jamboree TV',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 60,
+    was: 79.99,
+    url: 'https://www.amazon.com/dp/B0F66JNF9W',
+    source: 'CNN Underscored Nintendo Switch 2 Black Friday deals, 27 Nov 2026; dealnews; Gizmodo; 9to5Toys',
+    checked: '2026-11-27T16:25:00Z',
+    verdict: 'STRONG',
+    evidence: '25% off, $60 at Amazon (was $79.99)',
+  },
+  {
+    id: 'marvels-spider-man-2-ps5',
+    title: 'Marvel\u2019s Spider-Man 2 (PS5)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 30,
+    was: 69.99,
+    url: 'https://www.amazon.com/MARVELS-SPIDER-MAN-2-Standard-PlayStation-5/dp/B0C7WQRCPB',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; MacRumors accessory deals, 27 Nov 2026',
+    checked: '2026-11-27T16:25:00Z',
+    verdict: 'STRONG',
+    evidence: '57% off, $30 at Amazon (was $69.99); also $30 at Walmart',
+  },
+  {
+    id: 'god-of-war-ragnarok-ps5',
+    title: 'God of War Ragnar\u00f6k (PS5)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 30,
+    was: 69.99,
+    url: 'https://www.amazon.com/dp/B0B61YDF5V',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026',
+    checked: '2026-11-27T16:25:00Z',
+    verdict: 'STRONG',
+    evidence: '57% off, $30 at Amazon (was $69.99)',
+  },
+  {
+    id: 'assassins-creed-black-flag-resynced-ps5',
+    title: 'Assassin\u2019s Creed Black Flag Resynced (PS5)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 30,
+    was: 59.99,
+    url: 'https://www.amazon.com/dp/B0GY5YZC4P',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; Deku Deals',
+    checked: '2026-11-27T16:25:00Z',
+    verdict: 'NEW LOW',
+    evidence: 'All-time low $30 at Amazon (was $59.99), per 9to5Toys and Deku Deals',
+  },
+  {
+    id: 'nba-2k27-ps5',
+    title: 'NBA 2K27 (PS5)',
+    category: 'Gaming',
+    store: 'Amazon',
+    price: 29.99,
+    was: 69.99,
+    url: 'https://www.amazon.com/s?k=NBA+2K27+PS5',
+    source: '9to5Toys PlayStation/Switch 2 Black Friday game deals, 27 Nov 2026; Deku Deals; Consequence; dealnews',
+    checked: '2026-11-27T16:21:00Z',
+    verdict: 'STRONG',
+    evidence: '57% off, $29.99 at Amazon (was $69.99)',
+  },
+  {
+    id: 'samsung-frame-65-2026',
+    title: 'Samsung 65-inch The Frame TV (2026)',
+    category: 'TVs & Home Theater',
+    store: 'Samsung',
+    price: 999.99,
+    was: 1499.99,
+    url: 'https://www.samsung.com/',
+    source: 'MacRumors Black Friday accessory deals, 27 Nov 2026',
+    checked: '2026-11-27T16:22:00Z',
+    verdict: 'NEW LOW',
+    evidence: 'New low for Black Friday, $500 off, per MacRumors',
+  },
+  {
+    id: 'tcl-mini-led-55-best-buy',
+    title: 'TCL 55-inch Mini LED Smart TV',
+    category: 'TVs & Home Theater',
+    store: 'Best Buy',
+    price: 449.99,
+    was: 769.99,
+    url: 'https://www.bestbuy.com/site/searchpage.jsp?st=TCL+55+Mini+LED+Smart+TV',
+    source: 'MacRumors Black Friday accessory deals, 27 Nov 2026',
+    checked: '2026-11-27T16:22:00Z',
+    verdict: 'STRONG',
+    evidence: '$320 off at Best Buy, per MacRumors',
   },
 ];
 
